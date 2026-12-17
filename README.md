@@ -78,7 +78,7 @@ Filling the hex nut slots with a silicone sealant or similar will keep them from
 
 # Installation
 
-See installation instructions in [this pdf] (https://github.com/AERONET-Project/AERONET-mechanical-parts/blob/main/Aeronet%20Cable%20Holder/sensor%20head%20cable%20holder%20instructions.pdf)
+See installation instructions in [this pdf](https://github.com/AERONET-Project/AERONET-mechanical-parts/blob/main/Aeronet%20Cable%20Holder/sensor%20head%20cable%20holder%20instructions.pdf)
 
 # Feedback, Modifications, Suggestions or Improvements
 
